@@ -6,7 +6,7 @@ from sklearn.preprocessing import MinMaxScaler
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.naive_bayes import GaussianNB
-from sklearn.metrics import confusion_matrix, precision_score, recall_score, f1_score, roc_auc_score, roc_curve
+from sklearn.metrics import confusion_matrix, precision_score, recall_score, f1_score, roc_auc_score, roc_curve, accuracy_score
 from scipy.stats import ttest_rel
 
 # ==========================================
@@ -103,6 +103,7 @@ for nome, modelo in modelos.items():
     print(f"Matriz de Confusão:\n{cm}")
     print(f"Precisão: {precisao:.4f} | Recall: {recall:.4f}")
     print(f"F1-Score: {f1:.4f} | ROC AUC: {auc:.4f}")
+    print(f"Acurácia: {accuracy_score(y_reais, y_preditos):.4f}")
     print("-" * 65)
 
 # ==========================================
